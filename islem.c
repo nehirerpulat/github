@@ -13,7 +13,7 @@ cikarma=x-y;
 printf("cikarma: %.2f\n" , cikarma);
 carpma=x*y;
 printf("carpma: %.4f\n" , carpma);
-toplam=x/y;
+bolme=x/y;
 printf("bolme: %.6f\n" , bolme);
 
 return 0;
